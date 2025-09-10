@@ -4,6 +4,8 @@ import Hero from './components/Hero'
 import About from './components/About'
 import History from './components/History'
 import Footer from './components/Footer'
+import Faq from './components/Faq'
+import Gallery from './components/Gallery'
 
 
 function App() {
@@ -15,6 +17,8 @@ function App() {
      <Hero/>
      <About/>
      <History/>
+     <Gallery/>
+      <Faq/>
      <Footer/>
     </>
   )

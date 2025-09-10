@@ -11,7 +11,7 @@ const Navbar = () => {
 
   return (
     <>
-      <nav className=' fixed bg-white shadow-lg z-10 w-full px-20'>
+      <nav className=' fixed bg-white shadow-lg z-10 w-full md:px-20'>
         <div className='max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4'>
           <a
             href='#'
@@ -72,14 +72,14 @@ const Navbar = () => {
                   History
                 </a>
               </li>
-              {/* <li>
+              <li>
                 <a
-                  href='#'
+                  href='#gallery'
                   className='block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-yellow-700 md:p-0 '
                 >
-                  Pricing
+                 Gallery 
                 </a>
-              </li> */}
+              </li>
               <li>
                 <a
                   href='#'

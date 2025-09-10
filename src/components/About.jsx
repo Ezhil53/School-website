@@ -10,7 +10,9 @@ import {
   Lightbulb
 } from 'lucide-react'
 
-import School from '../assets/Images/school.jpg'
+import School from '../assets/Images/school.webp'
+import Rocket from '../assets/Images/shapes/rocket.jpg'
+import Bulb from '../assets/Images/shapes/bulb.png'
 
 const About = () => {
   const stats = [
@@ -46,7 +48,7 @@ const About = () => {
         'Encouraging creative problem-solving and technological fluency for the future workforce.'
     }
   ]
-// bg-gradient-to-r from-[#BC8A17] via-[#ffde39] to-[#BC8A17]
+  // bg-gradient-to-r from-[#BC8A17] via-[#ffde39] to-[#BC8A17]
   return (
     <div className='min-h-screen pt-30' id='about'>
       {/* Hero Section */}
@@ -56,7 +58,7 @@ const About = () => {
           <div className='text-center max-w-6xl mx-auto'>
             <h1 className='text-3xl md:text-5xl font-bold my-8 bg-gradient-to-r from-[#BC8A17] via-[#ffde39] to-[#BC8A17] bg-clip-text text-transparent'>
               About Our School
-                 <div className='w-42 h-1 bg-yellow-900 mx-auto my-3  rounded-full'></div>
+              <div className='w-42 h-1 bg-yellow-900 mx-auto my-3  rounded-full'></div>
             </h1>
             <div className='grid md:grid-cols-2 max-w-6xl my-20 gap-8 mx-auto'>
               <div className='max-w-4xl mx-auto'>
@@ -72,7 +74,6 @@ const About = () => {
                   exercitationem similique labore dolores, quisquam quas
                   ratione.
                 </p>
-             
               </div>
 
               <div className='p-4'>
@@ -82,8 +83,12 @@ const About = () => {
           </div>
         </div>
         {/* Floating Elements */}
-        <div className='absolute top-20 left-20 w-20 h-20 bg-yellow-300/60 rounded-full animate-pulse'></div>
-        <div className='absolute bottom-20 right-10 w-32 h-32 bg-blue-400/20 rounded-full animate-bounce'></div>
+        <div className='absolute top-40 right-20 w-30 h-30  animate-float'>
+          <img src={Rocket} alt='rocket' />
+        </div>
+        <div className='absolute bottom-30 left-10 w-32 h-32  animate-pulse'>
+        <img src={Bulb} alt="bulb" />
+        </div>
       </div>
 
       {/* Stats Section */}
